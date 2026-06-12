@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>سياسة الخصوصية - مصحف القراءات العشر | Privacy Policy</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --primary-color: #0B3E5A;
+            --accent-color: #C8A038;
+            --accent-hover: #E0B441;
+            --background-color: #F9F7F2;
+            --surface-color: #FFFFFF;
+            --text-color: #0D1F2B;
+            --text-secondary: #586975;
+            --border-color: rgba(200, 160, 56, 0.2);
+            --shadow-color: rgba(11, 62, 90, 0.06);
+            --transition-speed: 0.3s;
+            --font-ar: 'Cairo', sans-serif;
+            --font-en: 'Inter', sans-serif;
+            --glass-bg: rgba(255, 255, 255, 0.85);
+            --glass-border: rgba(200, 160, 56, 0.15);
+        }
+
+        [data-theme="dark"] {
+            --background-color: #121E26;
+            --surface-color: #1B2B36;
+            --text-color: #F0F4F7;
+            --text-secondary: #90A4AE;
+            --border-color: rgba(200, 160, 56, 0.15);
+            --shadow-color: rgba(0, 0, 0, 0.2);
+            --glass-bg: rgba(27, 43, 54, 0.85);
+            --glass-border: rgba(200, 160, 56, 0.1);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            transition: background-color var(--transition-speed), border-color var(--transition-speed), color var(--transition-speed), box-shadow var(--transition-speed);
+        }
+
+        body {
+            font-family: var(--font-ar);
+            background-color: var(--background-color);
+            color: var(--text-color);
+            line-height: 1.8;
+            padding-bottom: 60px;
+            overflow-x: hidden;
+            background-image: radial-gradient(circle at 10% 20%, rgba(200, 160, 56, 0.03) 0%, transparent 40%),
+                              radial-gradient(circle at 90% 80%, rgba(11, 62, 90, 0.03) 0%, transparent 40%);
+            background-attachment: fixed;
+        }
+
+        body.lang-en {
+            font-family: var(--font-en);
+        }
+
+        /* Language visibility toggle */
+        body.lang-ar .en-content { display: none !important; }
+        body.lang-en .ar-content { display: none !important; }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* Header & Navigation */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 0;
+            margin-bottom: 40px;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .logo-area {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .app-icon {
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, var(--primary-color), #165375);
+            border-radius: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 2px solid var(--accent-color);
+            box-shadow: 0 4px 12px var(--shadow-color);
+        }
+
+        .app-icon svg {
+            width: 28px;
+            height: 28px;
+            fill: var(--accent-color);
+        }
+
+        .app-title-header {
+            font-weight: 800;
+            font-size: 1.3rem;
+            color: var(--primary-color);
+        }
+
+        [data-theme="dark"] .app-title-header {
+            color: var(--accent-color);
+        }
+
+        .controls {
+            display: flex;
+            gap: 12px;
+        }
+
+        .btn {
+            background-color: var(--surface-color);
+            color: var(--text-color);
+            border: 1px solid var(--border-color);
+            padding: 8px 16px;
+            border-radius: 30px;
+            cursor: pointer;
+            font-family: inherit;
+            font-size: 0.9rem;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            box-shadow: 0 2px 6px var(--shadow-color);
+        }
+
+        .btn:hover {
+            border-color: var(--accent-color);
+            color: var(--accent-color);
+            transform: translateY(-1px);
+        }
+
+        .btn svg {
+            width: 18px;
+            height: 18px;
+            fill: currentColor;
+        }
+
+        /* Hero Section */
+        .hero {
+            text-align: center;
+            margin-bottom: 50px;
+            position: relative;
+        }
+
+        .hero h1 {
+            font-size: 2.2rem;
+            font-weight: 800;
+            color: var(--primary-color);
+            margin-bottom: 10px;
+            letter-spacing: -0.5px;
+        }
+
+        [data-theme="dark"] .hero h1 {
+            color: var(--accent-color);
+        }
+
+        .hero p {
+            color: var(--text-secondary);
+            font-size: 1.1rem;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* Content Cards */
+        .card {
+            background-color: var(--glass-bg);
+            border: 1px solid var(--glass-border);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 30px;
+            margin-bottom: 25px;
+            box-shadow: 0 8px 30px var(--shadow-color);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            left: 0;
+            height: 4px;
+            background: linear-gradient(90deg, var(--primary-color), var(--accent-color));
+        }
+
+        .card-header {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+
+        .card-icon {
+            width: 44px;
+            height: 44px;
+            border-radius: 12px;
+            background-color: rgba(200, 160, 56, 0.1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--accent-color);
+            flex-shrink: 0;
+        }
+
+        .card-icon svg {
+            width: 22px;
+            height: 22px;
+            fill: currentColor;
+        }
+
+        .card h2 {
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: var(--primary-color);
+        }
+
+        [data-theme="dark"] .card h2 {
+            color: var(--accent-color);
+        }
+
+        .card p, .card li {
+            color: var(--text-color);
+            font-size: 1rem;
+        }
+
+        .card p {
+            margin-bottom: 15px;
+        }
+
+        .card p:last-child {
+            margin-bottom: 0;
+        }
+
+        .card ul {
+            list-style: none;
+            padding-right: 20px;
+            margin-top: 10px;
+            margin-bottom: 15px;
+        }
+
+        body.lang-en .card ul {
+            padding-right: 0;
+            padding-left: 20px;
+        }
+
+        .card li {
+            margin-bottom: 8px;
+            position: relative;
+        }
+
+        .card li::before {
+            content: "•";
+            color: var(--accent-color);
+            font-weight: bold;
+            display: inline-block;
+            width: 1em;
+            margin-right: -1em;
+            position: absolute;
+            right: -15px;
+        }
+
+        body.lang-en .card li::before {
+            margin-right: 0;
+            margin-left: -1em;
+            left: -15px;
+            right: auto;
+        }
+
+        /* Contact Details */
+        .contact-info {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            margin-top: 15px;
+            padding: 10px 20px;
+            background-color: rgba(11, 62, 90, 0.05);
+            border-radius: 10px;
+            text-decoration: none;
+            color: var(--primary-color);
+            font-weight: 600;
+        }
+
+        [data-theme="dark"] .contact-info {
+            background-color: rgba(240, 244, 247, 0.05);
+            color: var(--accent-color);
+        }
+
+        .contact-info:hover {
+            opacity: 0.9;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 40px 0 20px;
+            border-top: 1px solid var(--border-color);
+            margin-top: 60px;
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+        }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                gap: 20px;
+                text-align: center;
+            }
+
+            .logo-area {
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            .hero h1 {
+                font-size: 1.8rem;
+            }
+
+            .card {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body class="lang-ar">
+
+    <div class="container">
+        <!-- Floating Header -->
+        <header>
+            <div class="logo-area">
+                <div class="app-icon">
+                    <!-- Quranic Book/Glow SVG -->
+                    <svg viewBox="0 0 24 24">
+                        <path d="M19,2H5A2,2 0 0,0 3,4V20A2,2 0 0,0 5,22H19A2,2 0 0,0 21,20V4A2,2 0 0,0 19,2M19,20H5V4H7V11L9.5,8.5L12,11V4H19V20M13.5,14H10.5V17H13.5V14Z" />
+                    </svg>
+                </div>
+                <span class="app-title-header ar-content">مصحف القراءات العشر</span>
+                <span class="app-title-header en-content">Mushaf Qiraat</span>
+            </div>
+            
+            <div class="controls">
+                <!-- Language Switcher Button -->
+                <button class="btn" id="lang-btn" onclick="toggleLanguage()">
+                    <!-- Globe SVG -->
+                    <svg viewBox="0 0 24 24">
+                        <path d="M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M12,4A2,2 0 0,1 14,6A2,2 0 0,1 12,8A2,2 0 0,1 10,6A2,2 0 0,1 12,4M12,18A2,2 0 0,1 14,20A2,2 0 0,1 12,22A2,2 0 0,1 10,20A2,2 0 0,1 12,18M18,12A2,2 0 0,1 20,14A2,2 0 0,1 18,16A2,2 0 0,1 16,14A2,2 0 0,1 18,12M6,12A2,2 0 0,1 8,14A2,2 0 0,1 6,16A2,2 0 0,1 4,14A2,2 0 0,1 6,12M12,10A2,2 0 0,1 14,12A2,2 0 0,1 12,14A2,2 0 0,1 10,12A2,2 0 0,1 12,10Z" />
+                    </svg>
+                    <span class="ar-content">English</span>
+                    <span class="en-content">العربية</span>
+                </button>
+
+                <!-- Theme Toggle Button -->
+                <button class="btn" id="theme-btn" onclick="toggleTheme()">
+                    <!-- Sun/Moon SVG -->
+                    <svg id="theme-svg" viewBox="0 0 24 24">
+                        <path d="M12,18C11.11,18 10.26,17.8 9.5,17.45C11.56,16.5 13,14.42 13,12C13,9.58 11.56,7.5 9.5,6.55C10.26,6.2 11.11,6 12,6A6,6 0 0,1 18,12A6,6 0 0,1 12,18M20,8.69V4H15.31L12,0.69L8.69,4H4V8.69L0.69,12L4,15.31V20H8.69L12,23.31L15.31,20H20V15.31L23.31,12L20,8.69Z" />
+                    </svg>
+                    <span class="ar-content" id="theme-text-ar">الوضع الداكن</span>
+                    <span class="en-content" id="theme-text-en">Dark Mode</span>
+                </button>
+            </div>
+        </header>
+
+        <!-- Hero Section -->
+        <section class="hero">
+            <h1 class="ar-content">سياسة الخصوصية</h1>
+            <h1 class="en-content">Privacy Policy</h1>
+            <p class="ar-content">تطبيق "مصحف القراءات العشر" – التزامنا التام بحماية خصوصيتك وأمان بياناتك.</p>
+            <p class="en-content">"Mushaf Qiraat" Application – Our absolute commitment to protecting your privacy and data security.</p>
+        </section>
+
+        <!-- Main Content Cards -->
+        <main>
+            <!-- Introduction Card -->
+            <div class="card">
+                <div class="card-header">
+                    <div class="card-icon">
+                        <!-- Shield Check SVG -->
+                        <svg viewBox="0 0 24 24">
+                            <path d="M12 22C17.5 19.66 21 14.34 21 8V3L12 1L3 3V8C3 14.34 6.5 19.66 12 22M12 4.18L19 7.3V12.18C19 16.92 16.14 20.89 12 22.82V21.64C12 21.64 12 21.64 12 21.62C7.86 19.72 5 15.76 5 11.02V7.3L12 4.18M11 7V9H13V7H11M11 11V17H13V11H11Z" />
+                        </svg>
+                    </div>
+                    <h2 class="ar-content">مقدمة</h2>
+                    <h2 class="en-content">Introduction</h2>
+                </div>
+                <p class="ar-content">تطبيق "مصحف القراءات العشر" هو تطبيق مجاني مفتوح المصدر تم تطويره لخدمة كتاب الله وتسهيل قراءته بالقراءات العشر المتواترة. تم تصميم هذا التطبيق ليعمل دون أي جمع للبيانات، مما يضمن الحفاظ التام على خصوصية المستخدم.</p>
+                <p class="en-content">"Mushaf Qiraat" is a free, open-source application developed to serve the Holy Quran and facilitate its reading in the ten canonical recitations. This app is designed to work without collecting any user data, ensuring absolute user privacy.</p>
+            </div>
+
+            <!-- Data Collection Card -->
+            <div class="card">
+                <div class="card-header">
+                    <div class="card-icon">
+                        <!-- Database Lock SVG -->
+                        <svg viewBox="0 0 24 24">
+                            <path d="M12,2C7.58,2 4,3.79 4,6C4,6.77 4.41,7.5 5.12,8.1C6.27,9.08 8.03,9.7 10,9.9V11.84C8.28,11.55 6.78,10.87 5.76,10C4.64,9.03 4,7.8 4,6.5V10.5C4,12.71 7.58,14.5 12,14.5C12.44,14.5 12.87,14.47 13.3,14.43V12.45C12.87,12.48 12.44,12.5 12,12.5C8.03,12.5 5.12,11.08 5.12,10.1C5.12,9.93 5.23,9.77 5.43,9.62C6.44,10.5 8.16,11.16 10.14,11.4C10.7,11.47 11.33,11.5 12,11.5C12.67,11.5 13.3,11.47 13.86,11.4C14.86,11.27 15.78,11 16.5,10.6C16.85,10.4 17.18,10.2 17.47,10C17.82,9.75 18,9.5 18,9.22V6C18,3.79 14.42,2 12,2M12,4C15.97,4 18.88,5.42 18.88,6.4C18.88,6.57 18.77,6.73 18.57,6.88C17.56,6 15.84,5.34 13.86,5.1C13.3,5.03 12.67,5 12,5C11.33,5 10.7,5.03 10.14,5.1C8.16,5.34 6.44,6 5.43,6.88C5.23,6.73 5.12,6.57 5.12,6.4C5.12,5.42 8.03,4 12,4M20,13.5H21.5V15.5H22V17H21V19H17V17H16V15.5H16.5V13.5H18V12C18,11.17 18.67,10.5 19.5,10.5C20.33,10.5 21,11.17 21,12V13.5H20M19.5,11.5C19.22,11.5 19,11.72 19,12V13.5H20V12C20,11.72 19.78,11.5 19.5,11.5Z" />
+                        </svg>
+                    </div>
+                    <h2 class="ar-content">جمع البيانات ومعالجتها</h2>
+                    <h2 class="en-content">Data Collection & Processing</h2>
+                </div>
+                <p class="ar-content"><strong>نحن لا نجمع أي بيانات.</strong> التطبيق يعمل بشكل كامل دون الحاجة لإنشاء حساب أو تسجيل دخول، ولا يقوم بجمع أو تخزين أو نقل أي بيانات شخصية، أو بيانات استخدام، أو معلومات تعريفية خاصة بجهازك.</p>
+                <p class="en-content"><strong>We do not collect any data.</strong> The app operates completely without the need for registration or accounts. It does not collect, store, or transmit any personal information, usage analytics, or device identifiers.</p>
+            </div>
+
+            <!-- Offline Operation & Downloads Card -->
+            <div class="card">
+                <div class="card-header">
+                    <div class="card-icon">
+                        <!-- Cloud Download SVG -->
+                        <svg viewBox="0 0 24 24">
+                            <path d="M19.35,10.04C18.67,6.59 15.64,4 12,4C9.11,4 6.6,5.64 5.35,8.04C2.34,8.36 0,10.91 0,14A6,6 0 0,0 6,20H19A5,5 0 0,0 24,15C24,12.36 21.95,10.22 19.35,10.04M17,13L12,18L7,13H10V9H14V13H17Z" />
+                        </svg>
+                    </div>
+                    <h2 class="ar-content">العمل بدون إنترنت وتحميل الملفات</h2>
+                    <h2 class="en-content">Offline Operations & Downloads</h2>
+                </div>
+                <p class="ar-content">يعمل التطبيق بالكامل دون اتصال بالإنترنت (Offline) بمجرد تثبيته وتنزيل الروايات المطلوبة. يتطلب التطبيق اتصالاً بالإنترنت فقط عندما تطلب صراحة تحميل حزمة رواية جديدة (الصور والنصوص) أو ملفات الصوت الخاصة بالقراء. يتم تحميل هذه الملفات بأمان ومباشرة من مستودعاتنا المفتوحة على منصة GitHub دون أي وسيط.</p>
+                <p class="en-content">Once installed and narration assets are staged, the application works completely offline. Internet connection is required only when you explicitly trigger the download of new narration packages (SVG pages and markers) or audio recitations. These assets are downloaded securely and directly from our open-source release pipelines on GitHub.</p>
+            </div>
+
+            <!-- Permissions Card -->
+            <div class="card">
+                <div class="card-header">
+                    <div class="card-icon">
+                        <!-- Key SVG -->
+                        <svg viewBox="0 0 24 24">
+                            <path d="M12.65,10C11.83,7.67 9.61,6 7,6A6,6 0 0,0 1,12A6,6 0 0,0 7,18C9.61,18 11.83,16.33 12.65,14H17V18H21V14H23V10H12.65M7,14A2,2 0 0,1 5,12A2,2 0 0,1 7,10A2,2 0 0,1 9,12A2,2 0 0,1 7,14Z" />
+                        </svg>
+                    </div>
+                    <h2 class="ar-content">الصلاحيات المطلوبة واستخدامها</h2>
+                    <h2 class="en-content">App Permissions & Usage</h2>
+                </div>
+                <p class="ar-content">يتطلب التطبيق بعض الصلاحيات الأساسية للعمل بشكل صحيح وتوفير تجربة مستخدم متكاملة:</p>
+                <p class="en-content">The application requires a few essential permissions to function correctly and deliver a complete user experience:</p>
+                <ul>
+                    <li class="ar-content"><strong>صلاحية الوصول للإنترنت:</strong> مطلوبة لتنزيل الروايات والملفات الصوتية من GitHub.</li>
+                    <li class="en-content"><strong>Internet Access:</strong> Required to fetch narration archives and audio recitation assets from GitHub.</li>
+                    
+                    <li class="ar-content"><strong>صلاحية التخزين / الوصول للملفات:</strong> مطلوبة لحفظ ملفات الروايات والصوت محلياً على جهازك ليتسنى لك استخدام التطبيق بالكامل دون إنترنت.</li>
+                    <li class="en-content"><strong>Storage Access:</strong> Required to save downloaded narration pages and audio files locally so you can read and listen offline.</li>
+                    
+                    <li class="ar-content"><strong>صلاحية الإشعارات:</strong> تُستخدم اختياريًا لعرض تقدم التحميل في لوحة التنبيهات، أو لإرسال تذكير أسبوعي يوم الجمعة لقراءة سورة الكهف.</li>
+                    <li class="en-content"><strong>Notifications:</strong> Used optionally to show download progress or to send a weekly reminder on Fridays to read Surah Al-Kahf.</li>
+                </ul>
+            </div>
+
+            <!-- Third-Party Card -->
+            <div class="card">
+                <div class="card-header">
+                    <div class="card-icon">
+                        <!-- Share/Handshake SVG -->
+                        <svg viewBox="0 0 24 24">
+                            <path d="M15,14C12.33,14 7,15.33 7,18V20H23V18C23,15.33 17.67,14 15,14M6,8.5A2.5,2.5 0 0,0 8.5,11A2.5,2.5 0 0,0 11,8.5A2.5,2.5 0 0,0 8.5,6A2.5,2.5 0 0,0 6,8.5M7.75,12.3C6.38,12.73 5.12,13.5 4,14.5V18H5V16.14C5,14.54 6.78,13.29 7.75,12.3M15,12A4,4 0 0,0 19,8A4,4 0 0,0 15,4A4,4 0 0,0 11,8A4,4 0 0,0 15,12M15,6A2,2 0 0,1 17,8A2,2 0 0,1 15,10A2,2 0 0,1 13,8A2,2 0 0,1 15,6Z" />
+                        </svg>
+                    </div>
+                    <h2 class="ar-content">الخدمات الخارجية (الجهات الثالثة)</h2>
+                    <h2 class="en-content">Third-Party Services</h2>
+                </div>
+                <p class="ar-content">يتم استضافة ملفات الروايات والتسجيلات الصوتية بشكل خارجي وتنزيلها عبر منصة <strong>GitHub</strong>. عندما يقوم التطبيق بتنزيل هذه الملفات، فإن الاتصال يخضع لسياسة خصوصية GitHub. لا نستخدم أي أدوات خارجية للتتبع، أو الإعلانات، أو التحليلات الإحصائية.</p>
+                <p class="en-content">Narration data packages and audio recitations are hosted on and downloaded from <strong>GitHub</strong>. When downloading these resources, the network request is governed by GitHub's privacy terms. We do not use any external trackers, advertising networks, or analytics SDKs.</p>
+            </div>
+
+            <!-- Contact Card -->
+            <div class="card">
+                <div class="card-header">
+                    <div class="card-icon">
+                        <!-- Mail SVG -->
+                        <svg viewBox="0 0 24 24">
+                            <path d="M20,4H4C2.89,4 2,4.89 2,6V18A2,2 0 0,0 4,20H20A2,2 0 0,0 22,18V6C22,4.89 21.1,4 20,4M20,8L12,13L4,8V6L12,11L20,6V8Z" />
+                        </svg>
+                    </div>
+                    <h2 class="ar-content">تواصل معنا</h2>
+                    <h2 class="en-content">Contact Us</h2>
+                </div>
+                <p class="ar-content">إذا كان لديك أي سؤال أو استفسار بخصوص سياسة الخصوصية هذه، يمكنك التواصل معنا مباشرة عبر البريد الإلكتروني أو فتح نقاش في صفحة مستودع المشروع:</p>
+                <p class="en-content">If you have any questions or feedback regarding this privacy policy, please reach out to us via email or open an issue on our project repository:</p>
+                
+                <a href="mailto:nacertaker@gmail.com" class="contact-info">
+                    <svg style="width:20px; height:20px; fill:currentColor;" viewBox="0 0 24 24">
+                        <path d="M22 6C22 4.9 21.1 4 20 4H4C2.9 4 2 4.9 2 6V18C2 19.1 2.9 20 4 20H20C21.1 20 22 19.1 22 18V6M20 6L12 11L4 6H20M20 18H4V8L12 13L20 8V18Z" />
+                    </svg>
+                    <span>nacertaker@gmail.com</span>
+                </a>
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <footer>
+            <p class="ar-content">تم التحديث في: يونيو 2026 | مصحف القراءات العشر</p>
+            <p class="en-content">Last updated: June 2026 | Mushaf Qiraat</p>
+        </footer>
+    </div>
+
+    <!-- Script logic for toggles -->
+    <script>
+        // Language Toggle
+        function toggleLanguage() {
+            const currentLang = document.body.className === 'lang-ar' ? 'en' : 'ar';
+            setLanguage(currentLang);
+        }
+
+        function setLanguage(lang) {
+            document.body.className = 'lang-' + lang;
+            document.documentElement.setAttribute('lang', lang);
+            document.documentElement.setAttribute('dir', lang === 'ar' ? 'rtl' : 'ltr');
+            localStorage.setItem('preferred-language', lang);
+        }
+
+        // Theme Toggle
+        function toggleTheme() {
+            const currentTheme = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+            setTheme(currentTheme);
+        }
+
+        function setTheme(theme) {
+            document.documentElement.setAttribute('data-theme', theme);
+            localStorage.setItem('preferred-theme', theme);
+            
+            const themeTextAr = document.getElementById('theme-text-ar');
+            const themeTextEn = document.getElementById('theme-text-en');
+            const themeSvgPath = document.querySelector('#theme-svg path');
+            
+            if (theme === 'dark') {
+                themeTextAr.textContent = 'الوضع المضيء';
+                themeTextEn.textContent = 'Light Mode';
+                // Sun path
+                themeSvgPath.setAttribute('d', 'M12,7A5,5 0 0,1 17,12A5,5 0 0,1 12,17A5,5 0 0,1 7,12A5,5 0 0,1 12,7M12,2A1,1 0 0,1 13,3V5A1,1 0 0,1 12,6A1,1 0 0,1 11,5V3A1,1 0 0,1 12,2M12,18A1,1 0 0,1 13,19V21A1,1 0 0,1 12,22A1,1 0 0,1 11,21V19A1,1 0 0,1 12,18M22,12A1,1 0 0,1 21,13H19A1,1 0 0,1 18,12A1,1 0 0,1 19,11H21A1,1 0 0,1 22,12M6,12A1,1 0 0,1 5,13H3A1,1 0 0,1 2,12A1,1 0 0,1 3,11H5A1,1 0 0,1 6,12M17.66,16.24L19.07,17.66A1,1 0 0,1 19.07,19.07A1,1 0 0,1 17.66,19.07L16.24,17.66A1,1 0 0,1 16.24,16.24A1,1 0 0,1 17.66,16.24M7.76,6.34L9.17,7.76A1,1 0 0,1 9.17,9.17A1,1 0 0,1 7.76,9.17L6.34,7.76A1,1 0 0,1 6.34,6.34A1,1 0 0,1 7.76,6.34M17.66,7.76A1,1 0 0,1 19.07,7.76L17.66,9.17A1,1 0 0,1 16.24,9.17A1,1 0 0,1 16.24,7.76L17.66,7.76M6.34,17.66A1,1 0 0,1 7.76,16.24L9.17,17.66A1,1 0 0,1 7.76,19.07L6.34,17.66Z');
+            } else {
+                themeTextAr.textContent = 'الوضع الداكن';
+                themeTextEn.textContent = 'Dark Mode';
+                // Moon path
+                themeSvgPath.setAttribute('d', 'M12,18C11.11,18 10.26,17.8 9.5,17.45C11.56,16.5 13,14.42 13,12C13,9.58 11.56,7.5 9.5,6.55C10.26,6.2 11.11,6 12,6A6,6 0 0,1 18,12A6,6 0 0,1 12,18M20,8.69V4H15.31L12,0.69L8.69,4H4V8.69L0.69,12L4,15.31V20H8.69L12,23.31L15.31,20H20V15.31L23.31,12L20,8.69Z');
+            }
+        }
+
+        // Initialize state on page load
+        (function() {
+            // Load language preference
+            const savedLang = localStorage.getItem('preferred-language');
+            if (savedLang) {
+                setLanguage(savedLang);
+            } else {
+                // Default to browser lang or Arabic
+                const browserLang = navigator.language || navigator.userLanguage;
+                if (browserLang.startsWith('en')) {
+                    setLanguage('en');
+                } else {
+                    setLanguage('ar');
+                }
+            }
+
+            // Load theme preference or media query
+            const savedTheme = localStorage.getItem('preferred-theme');
+            if (savedTheme) {
+                setTheme(savedTheme);
+            } else {
+                const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+                setTheme(prefersDark ? 'dark' : 'light');
+            }
+        })();
+    </script>
+</body>
+</html>
